@@ -1,0 +1,884 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Радощі">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="theme-color" content="#fffaf6">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<title>Календар радощів</title>
+<meta name="claude:search" content="Ніжний календар маленьких радощів у пудрово-рожевих і молочних тонах. Можна відкрити будь-який день і записати настрій, рівень енергії, до трьох маленьких планів, що принесло радість, чого хочеться, і відповісти на маленьке питання дня. Є цитата дня англійською з українським перекладом, колекція ідей для життя і добірка теплих нагадувань. Схоже на щоденник, journal, mood tracker у Pinterest-естетиці, без оцінок продуктивності.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&family=Marck+Script&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:light}
+:root{--bg:#fffaf6;--card:#ffffff;--blush:#fcefef;--powder:#f7dfe2;--rose:#e6a1ad;--deep:#c56f82;--ink:#4b3236;--mute:#9c8286;--line:#f1e1e2;--peach:#fbe3d4;--leaf:#a9bfa0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:20px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent}
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;
+background:radial-gradient(40vmax 30vmax at 100% 0,#fde7ea 0,transparent 70%),radial-gradient(35vmax 30vmax at 0 100%,#fdeee3 0,transparent 70%)}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+:focus-visible{outline:2px solid var(--deep);outline-offset:2px;border-radius:12px}
+main{max-width:620px;margin:0 auto;padding:max(18px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) max(90px,env(safe-area-inset-bottom)) max(16px,env(safe-area-inset-left))}
+button,a,.card{touch-action:manipulation;-webkit-user-select:none;user-select:none}
+textarea,input{-webkit-user-select:text;user-select:text}
+/* iPad and wider */
+@media(min-width:820px){
+  main{max-width:1120px;padding-left:max(32px,env(safe-area-inset-left));padding-right:max(32px,env(safe-area-inset-right))}
+  .brand b{font-size:36px}.brand small{font-size:22px}
+  .tabs a{height:46px;padding:0 20px;font-size:15px}
+  #v-day:not([hidden]){display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:28px;align-items:start}
+  .colA{position:sticky;top:max(16px,env(safe-area-inset-top))}
+  .colB{padding-top:18px}
+  .colB .box:first-child{margin-top:0}
+  .grid button{height:40px;font-size:15px}
+  .qf{min-height:230px}
+  textarea.note{min-height:110px}
+  .cards{columns:3 230px;column-gap:14px}
+  .card{margin-bottom:14px}
+  .intro h2{font-size:42px}
+  .big{padding:40px 40px 30px}
+}
+@media(min-width:820px) and (max-height:700px){.colA{position:static}}
+h2,h3{margin:0;font-weight:600}
+.serif{font-family:"Cormorant Garamond",Georgia,serif}
+.script{font-family:"Marck Script",cursive}
+
+/* top */
+.top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:34px;height:34px;flex:none}
+.brand b{display:block;font:600 italic 30px/1 "Cormorant Garamond",Georgia,serif}
+.brand small{display:block;font:20px/1.1 "Marck Script",cursive;color:var(--deep)}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:99px;background:var(--card);box-shadow:0 1px 0 var(--line),0 6px 18px -12px #c56f8255}
+.tabs a{height:40px;padding:0 14px;border-radius:99px;display:grid;place-items:center;font-size:14px;font-weight:600;color:var(--mute);text-decoration:none;transition:background .25s,color .25s}
+.tabs a[aria-current]{background:var(--powder);color:var(--ink)}
+
+section[hidden]{display:none}
+
+/* calendar */
+.cal{margin-top:18px;padding:12px 12px 10px;border-radius:24px;background:var(--card);box-shadow:0 1px 0 var(--line),0 10px 30px -22px #c56f8288}
+.chead{display:flex;align-items:center;justify-content:space-between;margin-bottom:4px}
+.chead b{font:600 italic 22px "Cormorant Garamond",Georgia,serif;text-transform:capitalize}
+.chead button{width:40px;height:40px;border-radius:12px;color:var(--mute);font-size:18px}
+.chead button:hover{background:var(--blush);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:2px;text-align:center}
+.grid i{font-style:normal;font-size:12px;color:var(--mute);padding:2px 0 4px}
+.grid button{position:relative;height:32px;border-radius:12px;font-size:14px;font-weight:600;color:var(--ink);transition:background .2s,transform .15s}
+.grid button:hover{background:var(--blush)}
+.grid button:active{transform:scale(.92)}
+.grid button.other{opacity:0}
+.grid button.today{color:var(--deep)}
+.grid button.today::before{content:"";position:absolute;inset:2px 6px;border-radius:10px;border:1.5px dashed var(--rose)}
+.grid button.sel{background:var(--powder)}
+.grid button span{position:absolute;left:50%;bottom:2px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--c,var(--rose))}
+
+/* day */
+.dhead{display:flex;align-items:center;gap:14px;margin:22px 0 14px}
+.dnum{font:600 54px/.9 "Cormorant Garamond",Georgia,serif;color:var(--deep)}
+.dhead div{flex:1}
+.dhead b{display:block;font:600 italic 26px/1.05 "Cormorant Garamond",Georgia,serif;text-transform:capitalize}
+.dhead small{color:var(--mute);font-size:14px}
+#toToday{height:40px;padding:0 14px;border-radius:99px;background:var(--blush);font-size:14px;font-weight:600;color:var(--deep)}
+#toToday[hidden]{display:none}
+
+.box{position:relative;margin-top:12px;padding:18px 18px 16px;border-radius:24px;background:var(--card);box-shadow:0 1px 0 var(--line),0 10px 30px -24px #c56f8288}
+.lab{display:flex;align-items:center;gap:8px;margin-bottom:10px;font:600 italic 21px/1.2 "Cormorant Garamond",Georgia,serif}
+.lab svg{width:16px;height:16px;flex:none;fill:var(--rose)}
+.lab small{margin-left:auto;font:13px Manrope,sans-serif;color:var(--mute);font-style:normal}
+
+/* quote */
+.qwrap{margin-top:4px;perspective:1400px}
+.qcard{display:block;width:100%;padding:0;text-align:left;border-radius:26px}
+.qin{display:grid;transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.2,.5,1)}
+.qwrap.flip .qin{transform:rotateY(180deg)}
+.qwrap.reveal .qin{animation:spin 1s cubic-bezier(.3,1.2,.5,1)}
+.qf{grid-area:1/1;position:relative;overflow:hidden;display:flex;flex-direction:column;justify-content:center;gap:10px;min-height:190px;padding:24px 22px 18px;border-radius:26px;
+background:linear-gradient(150deg,#fbe3e7,#fdf3ee 60%,#fbe7dc);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.back{transform:rotateY(180deg);background:linear-gradient(150deg,#fff,#fcefef)}
+.qf .spark{position:absolute;width:18px;height:18px;fill:#fff;opacity:.9}
+.qclosed,.qopen{display:flex;flex-direction:column;gap:10px}
+.qwrap.shut .qopen,.qwrap:not(.shut) .qclosed{display:none}
+.qclosed{align-items:center;text-align:center}
+.qclosed .env{width:84px;height:62px;animation:float 3s ease-in-out infinite}
+.qclosed b{font:600 italic 26px "Cormorant Garamond",Georgia,serif}
+.qclosed small,.qhint{font-size:13px;color:var(--mute)}
+.qt{font:600 italic clamp(24px,6.2vw,31px)/1.2 "Cormorant Garamond",Georgia,serif;text-wrap:pretty}
+.qua{font:500 clamp(18px,4.8vw,21px)/1.45 Manrope,sans-serif;text-wrap:pretty}
+.qwho{font:22px/1.1 "Marck Script",cursive;color:var(--deep)}
+.qwho small{display:block;font:13px Manrope,sans-serif;color:var(--mute);margin-top:2px}
+.qrow{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px}
+#nextQ{height:40px;padding:0 12px;border-radius:12px;font-size:14px;font-weight:600;color:var(--mute)}
+#nextQ:hover{color:var(--ink);background:var(--blush)}
+#why{display:inline-flex;align-items:center;gap:6px;height:40px;padding:0 16px;border-radius:99px;background:var(--card);font-size:14px;font-weight:700;color:var(--deep);box-shadow:0 1px 0 var(--line),0 6px 16px -10px #c56f82aa;transition:background .25s}
+#why svg{width:13px;height:13px;fill:var(--rose);transition:transform .5s}
+#why[aria-expanded=true]{background:var(--powder)}
+#why[aria-expanded=true] svg{transform:rotate(180deg) scale(1.2)}
+.qwrap.shut .qrow{visibility:hidden}
+.whybox{margin-top:8px;padding:16px 18px;border-radius:22px;background:var(--card);border:1.5px dashed var(--powder);animation:fadeup .5s cubic-bezier(.3,1.4,.5,1)}
+.whybox[hidden]{display:none}
+.whybox span{display:block;font:20px/1 "Marck Script",cursive;color:var(--deep);margin-bottom:6px}
+.whybox p{margin:0;font-size:16px;line-height:1.55}
+
+/* mood & energy */
+.moods{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.moods button{display:grid;justify-items:center;gap:4px;padding:8px 0 6px;border-radius:18px;font-size:12px;color:var(--mute);transition:background .2s,transform .2s}
+.moods button svg{width:42px;height:42px;transition:transform .35s cubic-bezier(.3,1.8,.5,1)}
+.moods button:hover svg{transform:scale(1.08)}
+.moods button[aria-pressed=true]{background:var(--blush);color:var(--ink);font-weight:600}
+.moods button[aria-pressed=true] svg{transform:scale(1.15) rotate(-6deg)}
+.energy{display:flex;align-items:center;gap:6px;margin-top:14px;flex-wrap:wrap}
+.energy>span{font-size:14px;color:var(--mute);margin-right:4px}
+.energy button{width:44px;height:44px;display:grid;place-items:center;border-radius:14px}
+.energy button i{width:20px;height:28px;border-radius:7px;border:2px solid var(--rose);transition:background .3s,transform .3s}
+.energy button.on i{background:linear-gradient(180deg,#f7b8c3,var(--rose));transform:translateY(-2px)}
+#eLab{font-size:14px;color:var(--deep);margin-left:4px}
+
+/* plans */
+.plans{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.plans li{display:flex;align-items:center;gap:8px;padding:4px 6px 4px 4px;border-radius:18px;background:var(--blush);transition:background .4s}
+.plans li.done{background:linear-gradient(90deg,#fbe3e7,#fdf0e9)}
+.pc{flex:none;width:44px;height:44px;display:grid;place-items:center}
+.pc span{width:28px;height:28px;border-radius:50%;border:2px solid var(--rose);display:grid;place-items:center;transition:all .3s;background:var(--card)}
+.pc svg{width:16px;height:16px;fill:#fff;transform:scale(0);transition:transform .4s cubic-bezier(.3,2,.5,1)}
+li.done .pc span{background:var(--deep);border-color:var(--deep)}
+li.done .pc svg{transform:scale(1)}
+li.pop{animation:pop .6s cubic-bezier(.3,1.7,.5,1)}
+.plans input{flex:1;height:44px;border:0;background:none;font-size:16px;padding:0 6px}
+.plans input:focus{outline:0}
+.plans input::placeholder{color:#c4aeb1}
+li.done input{text-decoration:line-through;text-decoration-color:var(--rose);color:var(--mute)}
+
+textarea.note{display:block;width:100%;min-height:84px;padding:12px 14px;border:0;border-radius:18px;background:var(--blush);resize:vertical;font-size:16px;line-height:1.5}
+textarea.note:focus{outline:2px solid var(--powder)}
+textarea.note::placeholder{color:#c4aeb1}
+.qday{margin:0 0 10px;font:500 18px/1.4 Manrope,sans-serif}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
+.ghost{height:40px;padding:0 12px;border-radius:12px;font-size:14px;font-weight:600;color:var(--mute)}
+.ghost:hover{color:var(--ink);background:var(--blush)}
+#saved{font-size:13px;color:var(--leaf);opacity:0;transition:opacity .4s}
+#saved.on{opacity:1}
+.foot{margin-top:28px;text-align:center;font:22px "Marck Script",cursive;color:var(--deep)}
+
+/* ideas & words */
+.intro{margin:22px 0 4px}
+.intro h2{font:600 italic 34px/1.05 "Cormorant Garamond",Georgia,serif}
+.intro p{margin:6px 0 0;color:var(--mute)}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}
+.chips button{height:38px;padding:0 14px;border-radius:99px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);font-size:14px;font-weight:600;color:var(--mute)}
+.chips button[aria-pressed=true]{background:var(--powder);box-shadow:none;color:var(--ink)}
+.cards{columns:2 220px;column-gap:10px}
+.card{break-inside:avoid;margin:0 0 10px;padding:16px;border-radius:22px;background:var(--card);box-shadow:0 1px 0 var(--line),0 10px 26px -22px #c56f8288}
+.card small{display:block;font:18px/1 "Marck Script",cursive;color:var(--deep);margin-bottom:6px}
+.card p{margin:0 0 10px}
+.card:nth-child(3n+2){background:#fdf3ee}.card:nth-child(4n+3){background:#fcefef}
+.add{height:36px;padding:0 12px;border-radius:99px;background:var(--blush);font-size:13px;font-weight:700;color:var(--deep)}
+.add:hover{background:var(--powder)}
+.wcard p{margin:0;font:600 italic 21px/1.3 "Cormorant Garamond",Georgia,serif}
+.big{position:relative;margin-top:14px;padding:30px 24px 22px;border-radius:28px;text-align:center;background:linear-gradient(150deg,#fbe3e7,#fdf3ee 60%,#fbe7dc);overflow:hidden}
+.big p{margin:6px 0 16px;font:600 italic clamp(26px,7vw,36px)/1.15 "Cormorant Garamond",Georgia,serif;text-wrap:balance}
+.big small{font:20px "Marck Script",cursive;color:var(--deep)}
+.big.swap p{animation:fadeup .6s cubic-bezier(.3,1.4,.5,1)}
+#more{height:46px;padding:0 20px;border-radius:99px;background:var(--card);font-weight:700;color:var(--deep);box-shadow:0 6px 16px -10px #c56f82aa}
+
+.backup{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+.backup button,.backup label{height:44px;padding:0 16px;border-radius:99px;background:var(--card);box-shadow:inset 0 0 0 1.5px var(--line);font-size:14px;font-weight:600;color:var(--mute);display:inline-grid;place-items:center;cursor:pointer}
+#imp{position:absolute;width:1px;height:1px;opacity:0}
+#bmsg{width:100%;text-align:center;font-size:14px;color:var(--mute);min-height:20px}
+.gen{display:grid;justify-items:center;gap:8px;margin-top:8px}
+.gen>button{display:inline-flex;align-items:center;gap:8px;height:52px;padding:0 24px;border-radius:99px;font-weight:700;font-size:16px;color:#fff;
+background:linear-gradient(135deg,#eeaab6,var(--deep));box-shadow:0 10px 22px -10px #c56f82;transition:transform .15s}
+.gen>button:active{transform:scale(.95)}
+.gen>button svg{width:16px;height:16px;fill:#fff;animation:wob 2.6s ease-in-out infinite}
+.gen small{font-size:13px;color:var(--mute);text-align:center}
+.link{font-size:13px;color:var(--deep);text-decoration:underline;text-underline-offset:3px;padding:6px 2px}
+@keyframes wob{0%,100%{transform:rotate(-10deg) scale(1)}50%{transform:rotate(10deg) scale(1.15)}}
+#toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);opacity:0;pointer-events:none;z-index:5;max-width:min(92vw,420px);
+padding:14px 20px;border-radius:20px;background:var(--ink);color:#fff;text-align:center;font-weight:600;transition:opacity .3s,transform .4s cubic-bezier(.3,1.6,.5,1)}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:4}
+
+@keyframes spin{0%{transform:rotateY(0)}50%{transform:rotateY(180deg) scale(1.05)}100%{transform:rotateY(360deg)}}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-6px) rotate(3deg)}}
+@keyframes pop{0%{transform:scale(1)}35%{transform:scale(1.04)}100%{transform:scale(1)}}
+@keyframes fadeup{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div class="brand">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 36c0-9 0-15 0-20" stroke="#a9bfa0" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M20 26c-5-1-8-4-8-8 4 0 7 3 8 8zM20 22c4-1 7-4 7-8-4 0-7 3-7 8z" fill="#c8d8bf"/><circle cx="20" cy="11" r="7" fill="#f2b6c0"/><circle cx="20" cy="11" r="3" fill="#fbe3d4"/></svg>
+      <div><b>Календар радощів</b><small>Less pressure. More joy. More life.</small></div>
+    </div>
+    <nav class="tabs" aria-label="Розділи">
+      <a href="#day" data-v="day">День</a>
+      <a href="#ideas" data-v="ideas">Ідеї</a>
+      <a href="#words" data-v="words">Нагадування</a>
+    </nav>
+  </header>
+
+  <section id="v-day">
+    <div class="colA">
+    <div class="cal">
+      <div class="chead">
+        <button id="pm" aria-label="Попередній місяць">&#8249;</button>
+        <b id="mTitle">грудень 2026</b>
+        <button id="nm" aria-label="Наступний місяць">&#8250;</button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </div>
+
+    <div class="dhead">
+      <span class="dnum" id="dNum">16</span>
+      <div><b id="dDow">середа</b><small id="dDate">16 грудня 2026</small></div>
+      <button id="toToday" hidden>Сьогодні</button>
+    </div>
+
+    <div class="qwrap shut" id="quote">
+      <button class="qcard" id="qCard" aria-label="Цитата дня">
+        <span class="qin">
+          <span class="qf front">
+            <svg class="spark" style="top:14px;right:18px" viewBox="0 0 20 20"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>
+            <svg class="spark" style="bottom:18px;left:16px;width:12px;height:12px" viewBox="0 0 20 20"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>
+            <span class="qclosed">
+              <svg class="env" viewBox="0 0 84 62" aria-hidden="true"><rect x="2" y="6" width="80" height="54" rx="8" fill="#fff"/><path d="M4 10l38 28 38-28" fill="none" stroke="#f2c4cc" stroke-width="2.5"/><path d="M42 30c-4-6-14-2-9 6l9 8 9-8c5-8-5-12-9-6z" fill="#e6a1ad"/></svg>
+              <b>Цитата дня</b>
+              <small>Натисни, щоб відкрити</small>
+            </span>
+            <span class="qopen">
+              <span class="qt" id="qEn" lang="en"></span>
+              <span class="qwho" id="qWho"></span>
+              <small class="qhint">Натисни, щоб побачити переклад</small>
+            </span>
+          </span>
+          <span class="qf back">
+            <span class="qua" id="qUa"></span>
+            <span class="qwho" id="qWho2"></span>
+            <small class="qhint">Натисни, щоб повернутися</small>
+          </span>
+        </span>
+      </button>
+      <div class="qrow">
+        <button id="nextQ">Інша цитата</button>
+        <button id="why" aria-expanded="false" aria-controls="whyBox"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Пояснення</button>
+      </div>
+      <div class="whybox" id="whyBox" hidden>
+        <span>Що тут для тебе</span>
+        <p id="qWhy"></p>
+      </div>
+    </div>
+
+    </div>
+    <div class="colB">
+    <div class="box">
+      <div class="lab"><svg viewBox="0 0 20 20"><path d="M10 18s-7-4.5-7-9.5A4 4 0 0 1 10 6a4 4 0 0 1 7 2.5C17 13.5 10 18 10 18z"/></svg>Мій настрій</div>
+      <div class="moods" id="moods"></div>
+      <div class="energy" id="energy"><span>Енергія</span></div>
+    </div>
+
+    <div class="box">
+      <div class="lab"><svg viewBox="0 0 20 20"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Маленькі плани<small>до трьох, якщо хочеться</small></div>
+      <ul class="plans" id="plans"></ul>
+    </div>
+
+    <div class="box">
+      <label class="lab" for="joy"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="4"/><path d="M10 0v3M10 17v3M0 10h3M17 10h3M3 3l2 2M15 15l2 2M3 17l2-2M15 5l2-2" stroke="#e6a1ad" stroke-width="1.6"/></svg>Що сьогодні принесло мені радість?</label>
+      <textarea class="note" id="joy" placeholder="Теплий чай, сонце на підвіконні, повідомлення від подруги…"></textarea>
+    </div>
+
+    <div class="box">
+      <label class="lab" for="wish"><svg viewBox="0 0 20 20"><path d="M10 1l2.6 5.6 6 .7-4.5 4.1 1.2 6L10 14.4 4.7 17.4l1.2-6L1.4 7.3l6-.7z"/></svg>Чого мені сьогодні хочеться?</label>
+      <textarea class="note" id="wish" placeholder="Просто запиши. Бажання — це компас."></textarea>
+    </div>
+
+    <div class="box">
+      <div class="lab"><svg viewBox="0 0 20 20"><circle cx="10" cy="10" r="9"/></svg>Маленьке питання дня</div>
+      <p class="qday" id="qDay"></p>
+      <label for="qa" class="sr" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)">Відповідь</label>
+      <textarea class="note" id="qa" placeholder="Якщо хочеться — відповідь тут."></textarea>
+      <div class="row"><span id="saved">Збережено</span><button class="ghost" id="nextAsk">Інше питання</button></div>
+    </div>
+
+    <p class="foot">Тут немає «треба». Тільки те, що хочеться.</p>
+    <div class="backup">
+      <button id="exp">Зберегти копію записів</button>
+      <label for="imp">Відновити з копії</label>
+      <input type="file" id="imp" accept=".json,application/json">
+      <div id="bmsg" role="status"></div>
+    </div>
+    </div>
+  </section>
+
+  <section id="v-ideas" hidden>
+    <div class="intro">
+      <h2>Ідеї для життя</h2>
+      <p>Маленькі способи повернути смак до днів. Сподобалась ідея — додай її в плани.</p>
+    </div>
+    <div class="chips" id="iChips"></div>
+    <div class="cards" id="iCards"></div>
+    <div class="gen"><button id="moreI"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Нові ідеї</button><small id="iCount"></small></div>
+  </section>
+
+  <section id="v-words" hidden>
+    <div class="intro">
+      <h2>Нагадування для тебе</h2>
+      <p>Про життя, свободу, твою цінність, радість від процесу і право бути собою.</p>
+    </div>
+    <div class="big" id="big">
+      <small id="bigCat">Моя цінність</small>
+      <p id="bigText"></p>
+      <button id="more">Ще одне нагадування</button>
+    </div>
+    <div class="chips" id="wChips"></div>
+    <div class="cards" id="wCards"></div>
+    <div class="gen"><button id="moreW"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0c1 6 4 9 10 10-6 1-9 4-10 10-1-6-4-9-10-10 6-1 9-4 10-10z"/></svg>Ще нагадування</button><small id="wCount"></small></div>
+  </section>
+</main>
+<div id="toast" role="status"></div>
+<canvas id="fx"></canvas>
+<script>
+{
+const $=s=>document.querySelector(s);
+const pad=n=>String(n).padStart(2,'0');
+const key=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const parse=k=>{const[y,m,d]=k.split('-').map(Number);return new Date(y,m-1,d)};
+const today=()=>key(new Date());
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fDow=new Intl.DateTimeFormat('uk-UA',{weekday:'long'});
+const fDate=new Intl.DateTimeFormat('uk-UA',{day:'numeric',month:'long',year:'numeric'});
+const fMonth=new Intl.DateTimeFormat('uk-UA',{month:'long',year:'numeric'});
+const calm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const dayN=k=>Math.round(parse(k)/864e5);
+
+/* ---------- content ---------- */
+const QUOTES=[
+['Be patient toward all that is unsolved in your heart and try to love the questions themselves.','Будь терплячою до всього невирішеного у своєму серці й спробуй полюбити самі питання.','Rainer Maria Rilke','Letters to a Young Poet','Не все має розв’язатися сьогодні. Можна жити з питаннями без відповідей — відповіді прийдуть самі, з часом.'],
+['Adopt the pace of nature: her secret is patience.','Обери темп природи: її секрет — терпіння.','Ralph Waldo Emerson','','Дерева не цвітуть швидше від того, що їх квапити. Ти теж маєш право рости у своєму темпі.'],
+['Finish each day and be done with it. You have done what you could.','Завершуй кожен день і відпускай його. Ти зробила все, що могла.','Ralph Waldo Emerson','лист до доньки','Вечір — час відпустити день, навіть якщо щось не встигла. Завтра — новий аркуш, без учорашніх боргів.'],
+['Nothing can bring you peace but yourself.','Ніщо не принесе тобі спокою, крім тебе самої.','Ralph Waldo Emerson','Self-Reliance','Спокій не прийде від ідеально виконаного списку. Він з’являється, коли ти стаєш на свій бік.'],
+['All shall be well, and all shall be well, and all manner of thing shall be well.','Усе буде добре, і все буде добре, і все на світі буде добре.','Julian of Norwich','Revelations of Divine Love','Ці слова написала жінка, що жила понад 600 років тому, в часи чуми. Навіть тоді вона вірила: усе буде добре. Ця віра — як ковдра для тривожного серця.'],
+['Hope is the thing with feathers that perches in the soul.','Надія — це пташка з пір’ям, що живе в душі.','Emily Dickinson','','Надія тиха й легка, вона не вимагає сил. Вона просто співає всередині, навіть коли важко.'],
+['I dwell in Possibility.','Я живу в Можливості.','Emily Dickinson','','Ти не застрягла. Перед тобою завжди більше дверей, ніж здається втомленим очам.'],
+['Forever is composed of nows.','Назавжди складається з «зараз».','Emily Dickinson','','Життя складається не з великих подій, а з маленьких «зараз». І це «зараз» — теж твоє життя.'],
+['I am no bird; and no net ensnares me: I am a free human being with an independent will.','Я не пташка, і жодна сітка мене не впіймає: я вільна людина з власною волею.','Charlotte Brontë','Jane Eyre','Героїня, яка не мала ні грошей, ні статусу, обрала себе і свою свободу. Ти теж маєш право на власну волю.'],
+['I would always rather be happy than dignified.','Я завжди воліла б бути щасливою, ніж правильною.','Charlotte Brontë','Jane Eyre','Не обов’язково бути правильною, серйозною і «як треба». Іноді найкраще рішення — те, від якого тепло.'],
+['The greatest thing in the world is to know how to belong to oneself.','Найбільше в світі — вміти належати самій собі.','Michel de Montaigne','Essays','Належати собі — значить не віддавати всі сили чужим очікуванням. Залиш собі хоч куточок дня.'],
+['We suffer more often in imagination than in reality.','Ми частіше страждаємо в уяві, ніж насправді.','Seneca','Letters','Більшість страхів так і не стається. Внутрішній критик малює найгірше, але реальність зазвичай м’якша.'],
+['Very little is needed to make a happy life.','Для щасливого життя потрібно зовсім небагато.','Marcus Aurelius','Meditations','Щастя — не в ідеальному житті, а в простих речах: чай, сонце, люди поруч. Воно ближче, ніж здається.'],
+['Dwell on the beauty of life. Watch the stars, and see yourself running with them.','Думай про красу життя. Дивись на зорі й уяви, що біжиш разом із ними.','Marcus Aurelius','Meditations','Навіть імператор знаходив час дивитися на небо. Підведи сьогодні очі — світ більший за твої турботи.'],
+['If you look the right way, you can see that the whole world is a garden.','Якщо дивитися правильно, видно, що весь світ — це сад.','Frances Hodgson Burnett','The Secret Garden','У цій книжці дівчинка знаходить таємний сад і оживає разом із ним. Красу можна вирощувати — і в світі, і в собі.'],
+['Where you tend a rose, a thistle cannot grow.','Де ти доглядаєш троянду, там не виросте будяк.','Frances Hodgson Burnett','The Secret Garden','Коли доглядаєш добрі думки, для злих не лишається місця. Посади сьогодні одну теплу думку про себе.'],
+['I’m not afraid of storms, for I’m learning how to sail my ship.','Я не боюся бур, бо вчуся вести свій корабель.','Louisa May Alcott','Little Women','Бурі будуть, але ти вчишся. Кожен складний день робить тебе вправнішою капітанкою свого життя.'],
+['To love oneself is the beginning of a lifelong romance.','Любов до себе — початок роману на все життя.','Oscar Wilde','An Ideal Husband','Стосунки з собою — найдовші в житті. Хай вони будуть ніжними.'],
+['With freedom, books, flowers, and the moon, who could not be happy?','Коли є свобода, книжки, квіти й місяць — як не бути щасливою?','Oscar Wilde','De Profundis','Вайлд написав це у в’язниці. Навіть там він бачив, як мало треба для щастя: свобода, книжки, квіти й місяць.'],
+['Rest is not idleness.','Відпочинок — це не лінощі.','John Lubbock','The Use of Life','Полежати на траві й подивитися на хмари — не марнування часу. Відпочинок теж наповнює життя.'],
+['There is no charm equal to tenderness of heart.','Немає чарів, рівних ніжності серця.','Jane Austen','Emma','Найбільша краса — у ніжності. Та ніжність, яку ти даруєш іншим, заслуговує повернутися й до тебе.'],
+['Even the darkest night will end and the sun will rise.','Навіть найтемніша ніч закінчиться, і зійде сонце.','Victor Hugo','Les Misérables','Навіть після найважчих днів настає ранок. Цей стан не назавжди.']
+];
+
+const MOODS=[
+ ['Важко','#d9d2e6',-1],['Тихо','#cfe0ec',-.4],['Спокійно','#f6e6cf',0],['Добре','#f8cdd5',.6],['Сяю','#f3a7b7',1]
+];
+const ELAB=['','мало сил','трішки сил','рівно','бадьоро','повно сил'];
+
+const ASK=[
+'Що б ти зробила сьогодні, якби ніхто нічого не оцінював?','Який запах нагадує тобі дитинство?','Яка пісня зараз найкраще описує твій настрій?',
+'Що маленьке сьогодні тебе здивувало?','Куди б ти поїхала, якби завтра був вільний день?','Що ти любила робити, коли тобі було десять?',
+'Яка річ у твоїй кімнаті тебе тішить?','Що б ти сказала собі рік тому?','Яка погода сьогодні схожа на тебе?',
+'Що тобі хочеться спробувати цього місяця?','Чий голос тебе заспокоює?','Якою була б твоя ідеальна неділя?',
+'Що ти зробила сьогодні тільки для себе?','Який колір у тебе сьогодні всередині?','Яка твоя маленька таємна радість?',
+'Яку книжку чи фільм хочеться прожити знову?','Що ти можеш сьогодні відпустити?','Кому ти вдячна, хоч він про це й не знає?',
+'Яке твоє улюблене місце в місті і чому?','Що сьогодні вийшло, хоч і не ідеально?','Що б ти порадила подрузі, яка прожила твій день?',
+'Коли сьогодні ти відчула хоч хвилинку спокою?'
+];
+
+const IDEAS={
+"Англійська": [
+"Подивитися серію англійською з субтитрами",
+"Вивчити 5 нових слів і скласти з ними речення",
+"Послухати англійський подкаст на прогулянці",
+"Прочитати коротке оповідання англійською",
+"Написати три речення про свій день англійською",
+"Переписати текст улюбленої англійської пісні й підспівати",
+"Переключити телефон на англійську на тиждень",
+"Подивитися TED-виступ на цікаву тему",
+"Записати голосове самій собі англійською",
+"Знайти 3 гарні англійські слова, яких немає в українській",
+"Приготувати страву за рецептом англійською",
+"Подивитися улюблений мультфільм англійською"
+],
+"Стрейчинг": [
+"10 хвилин розтяжки після пробудження",
+"Потягнутися під улюблену пісню",
+"Розім’яти шию й плечі після роботи",
+"Повільна розтяжка перед сном при свічці",
+"Поза дитини на 2 хвилини з глибоким диханням",
+"Йога для початківців — 15 хвилин за відео",
+"Розтягнути спину на підлозі, поки поруч остигає чай",
+"Покрутити стопами й зап’ястями просто зараз",
+"Привітати сонце розтяжкою біля відкритого вікна",
+"Ноги на стіну на 5 хвилин після довгого дня",
+"Стрейчинг разом із подругою по відеозв’язку",
+"10 повільних вдихів животом"
+],
+"Книги": [
+"Прочитати 10 сторінок за чаєм",
+"Піти в книгарню й погортати нове",
+"Перечитати улюблену книжку з дитинства",
+"Виписати цитату, що зачепила",
+"Почати книжку, яку давно відкладала",
+"Послухати аудіокнигу на прогулянці",
+"Почитати у ванні з піною",
+"Обрати книжку за обкладинкою — просто тому, що гарна",
+"Скласти список «хочу прочитати цього року»",
+"Обмінятися книжками з подругою",
+"Читати по одному віршу щовечора",
+"Записатися в бібліотеку"
+],
+"Кав’ярні": [
+"Сходити в нову кав’ярню й замовити щось незвичне",
+"Посидіти з книжкою біля вікна в кафе",
+"Скласти список кав’ярень, які хочеться спробувати",
+"Купити собі десерт просто так",
+"Сніданок у кафе в будній день",
+"Спробувати матчу, раф чи какао з маршмелоу",
+"Піти в кав’ярню з блокнотом і помалювати",
+"Покликати подругу на каву й теревені",
+"Знайти кав’ярню з котиком чи купою рослин",
+"Взяти каву з собою і випити її в парку",
+"Знайти найсмачніший круасан у місті",
+"Сфотографувати найгарнішу чашку дня"
+],
+"Прогулянки": [
+"Пройтися без навушників і помічати красиве",
+"Прогулянка на захід сонця",
+"Сфотографувати 5 гарних дрібниць по дорозі",
+"Піти вулицею, якою ще не ходила",
+"Ранкова прогулянка, поки місто сонне",
+"Знайти найкрасивіше дерево у своєму районі",
+"Погуляти в ботанічному саду",
+"Вийти під дощ із парасолькою",
+"Дійти до місця з видом на місто",
+"Зібрати маленький букет із квітів чи листя",
+"Прогулянка з улюбленим плейлистом",
+"Погуляти ввечері й подивитися на вогні у вікнах"
+],
+"Спілкування": [
+"Написати подрузі, за якою скучила",
+"Подзвонити мамі чи бабусі просто поговорити",
+"Влаштувати вечір настолок",
+"Сказати комусь щирий комплімент",
+"Надіслати комусь пісню, яка про нього нагадала",
+"Написати листівку від руки",
+"Запросити подругу на домашнє кіно",
+"Сказати близькій людині, за що ти її цінуєш",
+"Погуляти з кимось замість переписки",
+"Влаштувати чаювання з подругами",
+"Подякувати людині, яка колись допомогла",
+"Піти на зустріч людей зі спільним хобі"
+],
+"Тваринки": [
+"Погодувати птахів у парку",
+"Сходити в котокафе",
+"Віднести корм у притулок",
+"Подивитися відео з тваринками без жодної провини",
+"Погуляти з собакою з притулку",
+"Сходити в контактний зоопарк",
+"Почитати про незвичайну тваринку",
+"Намалювати свою улюблену тваринку",
+"Повісити годівничку для птахів",
+"Погладити кота знайомих",
+"Подивитися документальний фільм про природу",
+"Задонатити притулку хоч трошки"
+],
+"Творчість": [
+"Намалювати щось олівцем — не для ідеалу",
+"Зробити мудборд мрій",
+"Спекти щось нове",
+"Записати кілька рядків від серця",
+"Скласти плейлист свого настрою",
+"Розфарбувати сторінку розмальовки-антистрес",
+"Влаштувати фотосесію самій собі",
+"Зліпити щось із глини чи пластиліну",
+"Оформити сторінку щоденника з наліпками",
+"Переставити чи прикрасити щось у кімнаті",
+"Спробувати акварель, навіть якщо «не вмієш»",
+"Зробити браслет чи прикрасу своїми руками"
+],
+"Нові враження": [
+"Скуштувати страву кухні, якої ще не пробувала",
+"Піти на виставку чи концерт",
+"Влаштувати пікнік удома на підлозі",
+"Поїхати в сусіднє місто на день",
+"Записатися на майстер-клас",
+"Сходити в театр",
+"Спробувати щось нове з руху: танці, ковзани, скелелазіння",
+"Поїхати кудись без плану й подивитися, куди приведе",
+"Зустріти світанок",
+"Купити на ринку незнайомий фрукт",
+"Покататися на велосипеді чи самокаті",
+"Подивитися на зорі за містом"
+],
+"Затишок удома": [
+"Запалити свічку й увімкнути тиху музику",
+"Постелити свіжу постіль",
+"Купити квіти самій собі",
+"Зробити какао з корицею",
+"Вечір без телефону",
+"Прибрати одну маленьку поличку — і помилуватися",
+"Загорнутися в плед з улюбленим фільмом",
+"Відчинити вікно й послухати вечір",
+"Увімкнути гірлянду чи теплу лампу",
+"Приготувати щось смачне тільки для себе",
+"Спа-вечір: ванна, маска, крем",
+"Полити свої рослини й поговорити з ними"
+],
+"Турбота про себе": [
+"Лягти спати на годину раніше",
+"Випити склянку води просто зараз",
+"Зробити собі гарний манікюр",
+"Сказати собі вголос: я молодець",
+"Записати три речі, за які вдячна",
+"Вимкнути сповіщення на вечір",
+"Сходити на масаж",
+"Вдягнути найулюбленіший одяг без приводу",
+"Поплакати, якщо хочеться — це теж турбота",
+"Дозволити собі 20 хвилин нічого не робити",
+"Написати собі листа від імені найкращої подруги",
+"Відмовитися від однієї справи, яка не горить"
+],
+"Музика": [
+"Послухати альбом цілком, від початку до кінця",
+"Потанцювати на кухні",
+"Знайти нового виконавця за порадою подруги",
+"Заспівати в душі на повну",
+"Скласти плейлист «мій ідеальний ранок»",
+"Сходити на живий концерт",
+"Послухати саундтрек улюбленого фільму",
+"Спробувати пограти на інструменті чи в застосунку",
+"Згадати пісні свого найкращого літа",
+"Послухати класику під дощ"
+]
+};
+
+const WORDS={
+"Життя": [
+"Життя не чекає, поки ти все встигнеш. Воно вже тут.",
+"Маленькі радощі — не дрібниці. Це і є життя.",
+"День не мусить бути ідеальним, щоб бути гарним.",
+"Ти маєш право сповільнитися й помітити, як світить сонце.",
+"Радість не треба заслуговувати. Її можна просто брати.",
+"Дозволь собі просто бути, без мети.",
+"Найкращі моменти часто непомітні: тепло рук, сміх, світло з вікна.",
+"Почати знову можна будь-якого дня. Навіть у середу.",
+"Життя — не перегони. Тут немає фінішу, тільки дорога.",
+"Гарне завжди поруч, навіть у сірі дні. Його просто треба помітити."
+],
+"Свобода": [
+"Ти можеш змінити план. Ти можеш передумати.",
+"«Ні» — це теж повне речення.",
+"Тобі не треба нікому доводити, що ти достатньо стараєшся.",
+"Ти вільна відпочивати без пояснень.",
+"Твоє життя не мусить бути схожим на чиєсь.",
+"Ти можеш не відповідати одразу.",
+"Не треба бути продуктивною, щоб заслужити відпочинок.",
+"Чужі очікування — не твої обов’язки.",
+"Обирати себе — не егоїзм.",
+"Межі — це турбота про себе, а не стіни."
+],
+"Моя цінність": [
+"Твоя цінність не залежить від того, скільки ти сьогодні зробила.",
+"Ти достатня. Не «коли встигнеш» і не «коли станеш кращою». Зараз.",
+"Ти заслуговуєш на ту ніжність, яку даруєш іншим.",
+"Внутрішній критик — не правда про тебе. Це лише голос страху.",
+"Ти можеш помилятися й залишатися цінною.",
+"Ти цінна навіть у дні, коли нічого не виходить.",
+"Говори з собою так, як говориш із тими, кого любиш.",
+"Твоє тіло — дім, а не проєкт на виправлення.",
+"Ти вже маєш усе, щоб бути любленою.",
+"Порівнювати себе з іншими — як порівнювати квіти. Кожна цвіте у свій час."
+],
+"Процес": [
+"Не обов’язково робити добре. Досить робити з цікавістю.",
+"Повільно — теж рух.",
+"Насолоджуйся дорогою, а не лише фінішем.",
+"Ти не відстаєш. Ти йдеш своїм темпом.",
+"Спробувати — вже маленька перемога.",
+"Маленькі кроки теж ведуть далеко.",
+"Можна зробити наполовину. Половина — більше, ніж нічого.",
+"Відпочинок — частина шляху, а не втеча з нього.",
+"Помилка — це досвід, який ще не став мудрістю.",
+"Радій не лише результату, а й тому, що ти в дорозі."
+],
+"Бути собою": [
+"Ти не мусиш бути зручною. Ти можеш бути собою.",
+"Твої почуття справжні й важливі.",
+"Ти маєш право хотіти. Бажання — це компас.",
+"Те, що робить тебе «іншою», — твоя магія.",
+"Будь собою в дрібницях: у музиці, одязі, сміху.",
+"Твоя чутливість — це сила, а не слабкість.",
+"Не обов’язково всім подобатися. Важливо подобатися собі.",
+"Ти можеш змінюватися. Не мусиш бути тією, ким була вчора.",
+"Твій сміх, твої дивацтва, твої мрії — прекрасні.",
+"Ти маєш право на свої «хочу» і «не хочу»."
+]
+};
+
+/* ---------- storage ---------- */
+let cur=today(),days={},db=null,uid=null;
+try{days=JSON.parse(localStorage.getItem('joy-days')||'{}')||{}}catch(e){}
+const blank=k=>({k,mood:0,energy:0,plans:[],joy:'',wish:'',qa:'',qs:0,qq:0,qo:false,u:0});
+const get=k=>days[k]||blank(k);
+const has=d=>d&&(d.mood||d.energy||d.joy||d.wish||d.qa||(d.plans||[]).some(p=>p.t));
+function store(){try{localStorage.setItem('joy-days',JSON.stringify(days))}catch(e){}}
+const busy={},again={},timers={};
+async function push(k){
+  if(!db||!uid||!days[k])return;
+  if(busy[k]){again[k]=1;return}
+  busy[k]=1;try{await db.doc('data/users/'+uid+'/'+k).set(days[k])}catch(e){}
+  busy[k]=0;if(again[k]){again[k]=0;push(k)}
+}
+let st=0;
+function save(k,d,wait){
+  d.k=k;d.u=Date.now();days[k]=d;store();
+  clearTimeout(timers[k]);timers[k]=setTimeout(()=>push(k),wait||0);
+  const s=$('#saved');s.classList.add('on');clearTimeout(st);st=setTimeout(()=>s.classList.remove('on'),1400);
+  drawCal();
+}
+
+/* ---------- sound & petals ---------- */
+let ac=null;
+function tone(f,t=0,dur=.3,vol=.06){
+  try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();
+    const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;
+    o.type='sine';o.frequency.setValueAtTime(f,s);g.gain.setValueAtTime(0,s);g.gain.linearRampToValueAtTime(vol,s+.02);g.gain.exponentialRampToValueAtTime(.0001,s+dur);
+    o.connect(g).connect(ac.destination);o.start(s);o.stop(s+dur+.05)}catch(e){}
+}
+const chime=()=>[784,988,1175,1568].forEach((f,i)=>tone(f,i*.08,.5,.045));
+const cv=$('#fx'),cx=cv.getContext('2d');let parts=[],raf=0;
+function size(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;cx.setTransform(r,0,0,r,0,0)}
+size();addEventListener('resize',size);
+const PC=['#f6b9c4','#fbd5dc','#f3a7b7','#fde3d3','#ffffff','#e9c7d6'];
+function petals(x,y,n=24,p=6){
+  if(calm)return;
+  for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=p*(.3+Math.random()*.8);
+    parts.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-p*.5,r:4+Math.random()*4,c:PC[i%PC.length],rot:Math.random()*6,vr:(Math.random()-.5)*.2,life:1,sw:Math.random()*6})}
+  if(!raf)raf=requestAnimationFrame(tick);
+}
+function tick(){
+  cx.clearRect(0,0,innerWidth,innerHeight);parts=parts.filter(p=>p.life>0);
+  for(const p of parts){p.vy=Math.min(p.vy+.12,2.2);p.vx*=.97;p.sw+=.08;p.x+=p.vx+Math.sin(p.sw)*.6;p.y+=p.vy;p.rot+=p.vr;p.life-=.009;
+    cx.save();cx.globalAlpha=Math.max(p.life,0);cx.translate(p.x,p.y);cx.rotate(p.rot);cx.fillStyle=p.c;
+    cx.beginPath();cx.ellipse(0,0,p.r,p.r*.55,0,0,7);cx.fill();cx.restore()}
+  raf=parts.length?requestAnimationFrame(tick):0;if(!raf)cx.clearRect(0,0,innerWidth,innerHeight);
+}
+let tt=0;
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),2200)}
+
+/* ---------- calendar ---------- */
+let mon=parse(cur);mon.setDate(1);
+function drawCal(){
+  $('#mTitle').textContent=fMonth.format(mon).replace(/\s*р\.$/,'');
+  const first=(mon.getDay()+6)%7,dim=new Date(mon.getFullYear(),mon.getMonth()+1,0).getDate();
+  let h=['Пн','Вт','Ср','Чт','Пт','Сб','Нд'].map(w=>`<i>${w}</i>`).join('');
+  for(let i=0;i<first;i++)h+='<button class="other" tabindex="-1" aria-hidden="true"></button>';
+  for(let d=1;d<=dim;d++){
+    const k=key(new Date(mon.getFullYear(),mon.getMonth(),d)),dd=days[k];
+    const dot=has(dd)?`<span style="--c:${dd.mood?MOODS[dd.mood-1][1]:'var(--rose)'}"></span>`:'';
+    h+=`<button data-k="${k}" class="${k===today()?'today':''} ${k===cur?'sel':''}" aria-label="${esc(fDate.format(parse(k)))}">${d}${dot}</button>`;
+  }
+  $('#grid').innerHTML=h;
+}
+$('#grid').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){cur=b.dataset.k;render();tone(1046,0,.15,.03)}});
+$('#pm').addEventListener('click',()=>{mon.setMonth(mon.getMonth()-1);drawCal()});
+$('#nm').addEventListener('click',()=>{mon.setMonth(mon.getMonth()+1);drawCal()});
+$('#toToday').addEventListener('click',()=>{cur=today();mon=parse(cur);mon.setDate(1);render()});
+
+/* ---------- faces ---------- */
+function face(i,c){
+  const m=MOODS[i][2],y=27-m*1.5,cy=27+m*4;
+  return `<svg viewBox="0 0 42 42" aria-hidden="true"><circle cx="21" cy="21" r="19" fill="${c}"/>${m>.8?'<circle cx="11" cy="24" r="3" fill="#fff" opacity=".5"/><circle cx="31" cy="24" r="3" fill="#fff" opacity=".5"/>':''}<path d="${m>.5?'M13 17q2-3 4 0M25 17q2-3 4 0':'M13 17h4M25 17h4'}" stroke="#4b3236" stroke-width="2" fill="none" stroke-linecap="round"/><path d="M14 ${y}Q21 ${cy} 28 ${y}" stroke="#4b3236" stroke-width="2" fill="none" stroke-linecap="round"/></svg>`;
+}
+
+/* ---------- day ---------- */
+let qFlip=false,qDay=null,whyOpen=false;
+function showQuote(anim){
+  const d=get(cur),q=QUOTES[((dayN(cur)*3+(d.qs||0))%QUOTES.length+QUOTES.length)%QUOTES.length],b=$('#quote');
+  if(qDay!==cur){qDay=cur;qFlip=false;whyOpen=false}
+  $('#qEn').textContent='“'+q[0]+'”';$('#qUa').textContent='«'+q[1]+'»';
+  $('#qWhy').textContent=q[4]||'';
+  $('#whyBox').hidden=!whyOpen||!d.qo;$('#why').setAttribute('aria-expanded',String(whyOpen&&!!d.qo));
+  const who=esc(q[2])+(q[3]?'<small>'+esc(q[3])+'</small>':'');
+  $('#qWho').innerHTML=who;$('#qWho2').innerHTML=who;
+  b.classList.toggle('shut',!d.qo);b.classList.toggle('flip',qFlip);
+  if(anim){b.classList.remove('reveal');void b.offsetWidth;b.classList.add('reveal')}
+}
+const fresh=()=>({id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),t:'',d:false});
+function drawPlans(){
+  const d=get(cur),ps=[...(d.plans||[])];while(ps.length<3)ps.push(null);
+  $('#plans').innerHTML=ps.slice(0,3).map((p,i)=>`<li class="${p&&p.d?'done':''}" data-i="${i}"><button class="pc" aria-label="${p&&p.d?'Зняти позначку':'Позначити'}"><span><svg viewBox="0 0 20 20"><path d="M10 17s-6.5-4-6.5-8.6A3.5 3.5 0 0 1 10 6.3a3.5 3.5 0 0 1 6.5 2.1C16.5 13 10 17 10 17z"/></svg></span></button><input id="plan${i}" value="${p?esc(p.t):''}" placeholder="${['Маленький план…','Ще одна приємна дрібниця…','І, може, щось для душі…'][i]}" maxlength="120" aria-label="План ${i+1}"></li>`).join('');
+}
+function render(){
+  const dt=parse(cur),d=get(cur);
+  $('#dNum').textContent=dt.getDate();
+  $('#dDow').textContent=fDow.format(dt);
+  $('#dDate').textContent=fDate.format(dt).replace(/\s*р\.$/,'');
+  $('#toToday').hidden=cur===today();
+  if(mon.getMonth()!==dt.getMonth()||mon.getFullYear()!==dt.getFullYear()){mon=new Date(dt.getFullYear(),dt.getMonth(),1)}
+  drawCal();showQuote();
+  $('#moods').innerHTML=MOODS.map((m,i)=>`<button aria-pressed="${d.mood===i+1}">${face(i,m[1])}${m[0]}</button>`).join('');
+  $('#energy').innerHTML='<span>Енергія</span>'+[1,2,3,4,5].map(n=>`<button class="${d.energy>=n?'on':''}" aria-label="Енергія ${n} з 5"><i></i></button>`).join('')+`<b id="eLab">${ELAB[d.energy||0]}</b>`;
+  if(!document.activeElement||!document.activeElement.closest('#plans'))drawPlans();
+  for(const f of ['joy','wish','qa'])if(document.activeElement!==$('#'+f))$('#'+f).value=d[f]||'';
+  $('#qDay').textContent=ASK[((dayN(cur)*7+(d.qq||0))%ASK.length+ASK.length)%ASK.length];
+}
+
+$('#qCard').addEventListener('click',()=>{
+  const d=get(cur),b=$('#quote');
+  if(!d.qo){d.qo=true;qFlip=false;save(cur,d);showQuote(true);chime();
+    setTimeout(()=>{const r=b.getBoundingClientRect();petals(r.left+r.width/2,r.top+r.height/2,40,8)},450);return}
+  qFlip=!qFlip;b.classList.remove('reveal');b.classList.toggle('flip',qFlip);tone(qFlip?660:520,0,.25,.04);
+});
+$('#why').addEventListener('click',()=>{whyOpen=!whyOpen;showQuote();if(whyOpen){tone(659,0,.3,.04);tone(988,.1,.35,.03)}});
+$('#nextQ').addEventListener('click',()=>{const d=get(cur);d.qs=(d.qs||0)+1;d.qo=true;qFlip=false;whyOpen=false;save(cur,d,400);showQuote(true);tone(880,0,.2,.04)});
+$('#moods').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const i=[...b.parentNode.children].indexOf(b)+1,d=get(cur);
+  d.mood=d.mood===i?0:i;save(cur,d);render();
+  if(d.mood){tone(523+i*80,0,.3,.05);const r=$('#moods').children[i-1].getBoundingClientRect();petals(r.left+r.width/2,r.top+r.height/2,12,4)}
+});
+$('#energy').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;const n=[...$('#energy').querySelectorAll('button')].indexOf(b)+1,d=get(cur);
+  d.energy=d.energy===n?0:n;save(cur,d);render();if(d.energy)tone(392+n*70,0,.2,.04);
+});
+$('#plans').addEventListener('input',e=>{
+  if(e.target.tagName!=='INPUT')return;const i=+e.target.closest('li').dataset.i,d=get(cur);
+  d.plans=[...(d.plans||[])];while(d.plans.length<=i)d.plans.push(fresh());
+  d.plans[i]={...d.plans[i],t:e.target.value};save(cur,d,700);
+});
+$('#plans').addEventListener('keydown',e=>{if(e.key==='Enter'&&e.target.tagName==='INPUT'){e.preventDefault();e.target.blur()}});
+$('#plans').addEventListener('focusout',()=>setTimeout(()=>{if(!document.activeElement.closest('#plans'))drawPlans()},0));
+$('#plans').addEventListener('click',e=>{
+  const b=e.target.closest('.pc');if(!b)return;const li=b.closest('li'),i=+li.dataset.i,d=get(cur),p=(d.plans||[])[i];
+  if(!p||!p.t.trim()){li.querySelector('input').focus();return}
+  d.plans=[...d.plans];d.plans[i]={...p,d:!p.d};save(cur,d);drawPlans();
+  if(d.plans[i].d){const el=$(`#plans li[data-i="${i}"]`);el.classList.add('pop');const r=el.querySelector('.pc').getBoundingClientRect();petals(r.left+r.width/2,r.top+r.height/2,26,6);chime();
+    const n=d.plans.filter(x=>x.t&&x.t.trim()),done=n.filter(x=>x.d).length;
+    toast(done===n.length&&n.length>1?'Як гарно. Можна просто радіти цьому дню.':['Ти це зробила.','Маленька радість зарахована.','Гарний крок. Без поспіху.'][done%3]);}
+});
+for(const f of ['joy','wish','qa'])$('#'+f).addEventListener('input',e=>{const d=get(cur);d[f]=e.target.value.slice(0,3000);save(cur,d,800)});
+$('#nextAsk').addEventListener('click',()=>{const d=get(cur);d.qq=(d.qq||0)+1;save(cur,d,400);render();tone(880,0,.2,.04)});
+
+/* ---------- ideas ---------- */
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function deck(src,box,chips,count,btn,card,per){
+  const S={cat:'Усі',seen:new Set(),all:false};
+  const pool=()=>Object.entries(src).flatMap(([c,a])=>a.map(t=>[c,t])).filter(([c])=>S.cat==='Усі'||c===S.cat);
+  function draw(anim){
+    $(chips).innerHTML=['Усі',...Object.keys(src)].map(c=>`<button aria-pressed="${c===S.cat}">${esc(c)}</button>`).join('');
+    const p=pool();let list;
+    if(S.all)list=p;
+    else{let f=p.filter(x=>!S.seen.has(x[1]));if(f.length<per){p.forEach(x=>S.seen.delete(x[1]));f=p.slice()}
+      list=shuffle(f).slice(0,per);list.forEach(x=>S.seen.add(x[1]))}
+    $(box).innerHTML=list.map(([c,t],i)=>card(c,t,anim?i:-1)).join('');
+    const left=p.filter(x=>!S.seen.has(x[1])).length;
+    $(count).innerHTML=S.all?`Усі ${p.length} — <button class="link" data-all="0">показувати порціями</button>`:
+      `${left?'Ще '+left+' чекають':'Ти побачила всі — далі по колу'} · <button class="link" data-all="1">показати всі ${p.length}</button>`;
+  }
+  $(chips).addEventListener('click',e=>{const b=e.target.closest('button');if(b){S.cat=b.textContent;draw(true)}});
+  $(btn).addEventListener('click',e=>{S.all=false;draw(true);const r=e.currentTarget.getBoundingClientRect();petals(r.left+r.width/2,r.top+r.height/2,22,6);chime()});
+  $(count).addEventListener('click',e=>{const b=e.target.closest('[data-all]');if(b){S.all=b.dataset.all==='1';draw(true)}});
+  return draw;
+}
+const anim=i=>i<0?'':` style="animation:fadeup .55s ${i*.06}s cubic-bezier(.3,1.4,.5,1) backwards"`;
+const drawIdeas=deck(IDEAS,'#iCards','#iChips','#iCount','#moreI',(c,t,i)=>`<div class="card"${anim(i)}><small>${esc(c)}</small><p>${esc(t)}</p><button class="add" data-t="${esc(t)}">+ у плани</button></div>`,8);
+$('#iCards').addEventListener('click',e=>{
+  const b=e.target.closest('.add');if(!b)return;const d=get(cur);d.plans=[...(d.plans||[])];
+  let i=d.plans.findIndex(p=>!p.t||!p.t.trim());if(i<0&&d.plans.length<3){d.plans.push(fresh());i=d.plans.length-1}
+  if(i<0){toast('На цей день уже три плани. І цього цілком досить.');return}
+  d.plans[i]={...d.plans[i],t:b.dataset.t,d:false};save(cur,d);drawPlans();
+  const r=b.getBoundingClientRect();petals(r.left+r.width/2,r.top,14,4);tone(988,0,.25,.04);
+  toast('Додано в плани на '+fDate.format(parse(cur)).replace(/\s*\d{4}.*$/,''));
+});
+
+/* ---------- words ---------- */
+let bigI=-1;
+const allW=()=>Object.entries(WORDS).flatMap(([c,a])=>a.map(t=>[c,t]));
+const drawWords=deck(WORDS,'#wCards','#wChips','#wCount','#moreW',(c,t,i)=>`<div class="card wcard"${anim(i)}><small>${esc(c)}</small><p>${esc(t)}</p></div>`,8);
+function nextBig(anim){
+  const a=allW();let i;do{i=Math.floor(Math.random()*a.length)}while(a.length>1&&i===bigI);bigI=i;
+  $('#bigCat').textContent=a[i][0];$('#bigText').textContent=a[i][1];
+  if(anim){const b=$('#big');b.classList.remove('swap');void b.offsetWidth;b.classList.add('swap');tone(784,0,.4,.04);tone(1175,.1,.4,.03)}
+}
+$('#more').addEventListener('click',()=>nextBig(true));
+
+/* ---------- backup ---------- */
+$('#exp').addEventListener('click',async()=>{
+  const json=JSON.stringify({app:'joy-calendar',v:1,days}),m=$('#bmsg'),name='radoshchi-'+today()+'.json';
+  try{
+    if(window.self!==window.top)throw 0;
+    const file=new File([json],name,{type:'application/json'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){
+      try{await navigator.share({files:[file],title:'Календар радощів — копія'});m.textContent='Копію збережено.';return}
+      catch(e){if(e&&e.name==='AbortError')return}
+    }
+    const a=document.createElement('a');a.href=URL.createObjectURL(file);a.download=name;document.body.appendChild(a);a.click();a.remove();
+    m.textContent='Копію збережено у Завантаження: '+name;
+  }catch(e){
+    try{await navigator.clipboard.writeText(json);m.textContent='Копію скопійовано в буфер обміну.'}catch(e2){m.textContent='Не вдалося зберегти копію.'}
+  }
+});
+$('#imp').addEventListener('change',async e=>{
+  const f=e.target.files[0],m=$('#bmsg');if(!f)return;
+  try{
+    const src=JSON.parse(await f.text()).days;if(!src||typeof src!=='object')throw 0;
+    let n=0;const S=v=>String(v||'').slice(0,3000);
+    for(const k in src){
+      const r=src[k];if(!/^\d{4}-\d{2}-\d{2}$/.test(k)||!r||typeof r!=='object')continue;
+      if(days[k]&&(days[k].u||0)>=(r.u||0))continue;
+      days[k]={k,u:+r.u||Date.now(),mood:Math.min(5,Math.max(0,+r.mood||0)),energy:Math.min(5,Math.max(0,+r.energy||0)),
+        plans:(Array.isArray(r.plans)?r.plans:[]).slice(0,3).map(p=>({id:String(p.id||Math.random()),t:S(p.t).slice(0,120),d:!!p.d})),
+        joy:S(r.joy),wish:S(r.wish),qa:S(r.qa),qs:+r.qs||0,qq:+r.qq||0,qo:!!r.qo};
+      push(k);n++;
+    }
+    store();render();m.textContent='Відновлено днів: '+n;
+  }catch(err){m.textContent='Це не схоже на файл копії календаря.'}
+  e.target.value='';
+});
+
+/* ---------- views ---------- */
+function view(){
+  const v=['day','ideas','words'].includes(location.hash.slice(1))?location.hash.slice(1):'day';
+  for(const x of ['day','ideas','words'])$('#v-'+x).hidden=x!==v;
+  document.querySelectorAll('.tabs a').forEach(a=>a.toggleAttribute('aria-current',a.dataset.v===v));
+}
+addEventListener('hashchange',view);
+
+drawIdeas();drawWords();nextBig();render();view();
+
+/* ---------- sync ---------- */
+(async()=>{try{
+  if(!window.claude||!window.claude.use)return;
+  const [d,u]=await Promise.all([window.claude.use('db'),window.claude.use('user')]);
+  if(!d||!u)return;const id=await u.id();if(!id)return;
+  db=d;uid=id;
+  db.collection('data/users/'+uid).onSnapshot(snap=>{
+    let ch=0;const remote={};
+    for(const doc of snap.docs){const r=doc.data();const k=r&&r.k;if(!k)continue;remote[k]=r.u||0;
+      const l=days[k];if(!l||(r.u||0)>(l.u||0)){days[k]=JSON.parse(JSON.stringify(r));ch=1}}
+    if(!(snap.metadata&&snap.metadata.fromCache))for(const k in days)if((days[k].u||0)>(remote[k]||0))push(k);
+    if(ch){store();render()}
+  },()=>{});
+}catch(e){}})();
+}
+</script>
+</body>
+</html>
